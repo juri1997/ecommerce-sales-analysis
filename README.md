@@ -85,16 +85,29 @@ A correlation heatmap was used to examine relationships between sales, quantity,
 
 ## Project Visualizations
 
-The project includes visualisations for:
+### 1. Sales by Category
+![Sales by Category](charts/sales_by_category.png)
 
-- Sales by Category
-- Profit by Category
-- Sales by Region
-- Monthly Sales Trend
-- Profit by Sub-Category
-- Discount vs Profit
-- Sales and Profit Correlation
-- Profit Comparison Across Regions
+### 2. Profit by Category
+![Profit by Category](charts/profit_by_category.png)
+
+### 3. Sales by Region
+![Sales by Region](charts/sales_by_region.png)
+
+### 4. Profit by Region
+![Profit by Region](charts/profit_by_region.png)
+
+### 5. Monthly Sales Trend
+![Monthly Sales Trend](charts/monthly_sales_trend.png)
+
+### 6. Profit by Sub-Category
+![Profit by Sub-Category](charts/profit_by_subcategory.png)
+
+### 7. Discount vs Profit
+![Discount vs Profit](charts/discount_vs_profit.png)
+
+### 8. Correlation Heatmap
+![Correlation Heatmap](charts/correlation_heatmap.png)
 
 ## Repository Structure
 
