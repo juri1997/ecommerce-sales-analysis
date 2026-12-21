@@ -100,23 +100,28 @@ The project includes visualisations for:
 ## Repository Structure
 
 ```text
-Ecommerce-Sales-Analysis/
+## Repository Structure
+
+```text
+ecommerce-sales-analysis/
+│
+├── charts/
+│   ├── correlation_heatmap.png
+│   ├── discount_vs_profit.png
+│   ├── monthly_sales_trend.png
+│   ├── profit_by_category.png
+│   ├── profit_by_region.png
+│   ├── profit_by_subcategory.png
+│   ├── sales_by_category.png
+│   └── sales_by_region.png
 │
 ├── Ecommerce_Sales_Analysis.ipynb
-├── Sample - Superstore.csv
-├── cleaned_superstore_data.csv
 ├── README.md
-│
-└── charts/
-    ├── correlation_heatmap.png
-    ├── discount_vs_profit.png
-    ├── monthly_sales_trend.png
-    ├── profit_by_category.png
-    ├── profit_by_region.png
-    ├── profit_by_subcategory.png
-    ├── sales_by_category.png
-    └── sales_by_region.png
+├── Sample - Superstore.csv
+└── cleaned_superstore_data.csv
 ```
+```
+
 
 ## How to Run the Project
 
