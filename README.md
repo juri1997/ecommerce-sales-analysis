@@ -108,15 +108,14 @@ Ecommerce-Sales-Analysis/
 ├── README.md
 │
 └── charts/
-    ├── sales_by_category.png
-    ├── profit_by_category.png
-    ├── sales_by_region.png
-    ├── monthly_sales_trend.png
-    ├── subcategory_profit.png
-    ├── top_10_products.png
-    ├── discount_vs_profit.png
     ├── correlation_heatmap.png
-    └── profit_comparison_regions.png
+    ├── discount_vs_profit.png
+    ├── monthly_sales_trend.png
+    ├── profit_by_category.png
+    ├── profit_by_region.png
+    ├── profit_by_subcategory.png
+    ├── sales_by_category.png
+    └── sales_by_region.png
 ```
 
 ## How to Run the Project
