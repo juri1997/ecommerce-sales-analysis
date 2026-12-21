@@ -92,14 +92,10 @@ The project includes visualisations for:
 - Sales by Region
 - Monthly Sales Trend
 - Profit by Sub-Category
-- Top 10 Products by Sales
 - Discount vs Profit
 - Sales and Profit Correlation
 - Profit Comparison Across Regions
 
-## Repository Structure
-
-```text
 ## Repository Structure
 
 ```text
@@ -119,7 +115,6 @@ ecommerce-sales-analysis/
 ├── README.md
 ├── Sample - Superstore.csv
 └── cleaned_superstore_data.csv
-```
 ```
 
 
